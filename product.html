@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="author" content="Дышленко Александр, CS 406">
+<meta name="author" content="Дышленко Александр, CS 406">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Продукт — Tolqyn AI</title>
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Manrope:wght@400;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+<a class="logo" href="index.html" aria-label="Tolqyn AI — на главную"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="19" fill="#101a2e"/><path d="M5 20q3.75-12 7.5 0t7.5 0 7.5 0 7.5 0" fill="none" stroke="#19c3b1" stroke-width="3" stroke-linecap="round"/><circle cx="20" cy="20" r="3" fill="#ffb703"/></svg>Tolqyn</a>
+<nav aria-label="Основное меню"><a href="index.html">Главная</a><a href="product.html">Продукт</a><a href="demo.html">Демо</a><a href="team.html">Команда</a><a href="contact.html">Контакты</a></nav>
+<button class="tt" id="theme" aria-label="Переключить тему">Тема</button>
+</header>
+<main>
+<section class="page on" id="product">
+<h1>Продукт</h1><p>Три модуля, которые работают вместе или по отдельности. Выберите отрасль, чтобы увидеть сценарии.</p>
+<div class="chips" role="group" aria-label="Фильтр по отрасли">
+<button class="chip" aria-pressed="true" data-f="all">Все</button><button class="chip" aria-pressed="false" data-f="bank">Банки</button><button class="chip" aria-pressed="false" data-f="gov">Госуслуги</button><button class="chip" aria-pressed="false" data-f="shop">Ритейл</button></div>
+<div class="grid" id="uc">
+<div class="card tilt" data-c="bank"><h3>Проверка звонков</h3><p>Находит нарушения скрипта в 100% разговоров, а не в выборке.</p></div>
+<div class="card tilt" data-c="gov"><h3>Голосовая запись к врачу</h3><p>Гражданин говорит по-казахски или по-русски, система заполняет форму.</p></div>
+<div class="card tilt" data-c="shop"><h3>Поддержка в мессенджерах</h3><p>Голосовые сообщения клиентов превращаются в тикеты.</p></div>
+<div class="card tilt" data-c="bank"><h3>Антифрод по голосу</h3><p>Сигнал оператору, если клиент говорит под диктовку.</p></div>
+<div class="card tilt" data-c="gov"><h3>Протоколы заседаний</h3><p>Стенограмма на двух языках через несколько минут после встречи.</p></div></div>
+<h2 style="margin-top:3rem">Калькулятор тарифа</h2>
+<div class="card" style="max-width:520px"><label for="min">Минут речи в месяц: <b id="minv">10 000</b></label>
+<input id="min" type="range" min="1000" max="200000" step="1000" value="10000">
+<label for="plan">Тариф</label><select id="plan"><option value="1">Стандарт</option><option value="1.6">С анализом тональности</option><option value="2.4">С локальным развёртыванием</option></select>
+<p style="margin-top:1rem">Ориентировочно в месяц: <b id="price" style="font:700 1.6rem Unbounded;color:var(--acc)"></b></p></div>
+</section>
+</main>
+
+<footer><span>© 2026 Tolqyn AI. Учебный проект, Toraighyrov University. Автор: Дышленко Александр, CS 406. Автор: Дышленко Александр, CS 406</span><span>Павлодар, Казахстан</span></footer>
+<script src="js/main.js"></script>
+</body>
+</html>
